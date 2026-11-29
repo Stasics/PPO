@@ -9,24 +9,27 @@
 | № | Задание | Файл |
 |---|---------|------|
 | — | Краткий словарь терминов | [GLOSSARY.md](GLOSSARY.md) |
-| 1.0 | Vision & Scope | [docs/01-vision-scope.md](docs/01-vision-scope.md) |
-| 2.0 | Use Case Diagram | [docs/02-use-cases.md](docs/02-use-cases.md) |
-| 3.0 | Activity Diagram (3 прецедента) | [docs/03-activity-diagrams.md](docs/03-activity-diagrams.md) |
-| 4.0 | Термины, бизнес-правила, сущности | [docs/04-domain-model.md](docs/04-domain-model.md) |
-| 5.0 | Функциональные требования первичной приёмки | [docs/05-requirements.md](docs/05-requirements.md) |
+| 1.0 | Vision & Scope | [WORKLOG.md](WORKLOG.md) |
+| 2.0 | Use Case Diagram | [UC-UML_Diagramm.png](UC-UML_Diagramm.png) |
+| 3.0 | Activity Diagram (3 прецедента) | [activity-diagram.png](activity-diagram.png) |
+| 4.0 | Термины, бизнес-правила, сущности | [domain-model.md](domain-model.md) |
+| 5.0 | Функциональные требования первичной приёмки | [Lean_Feature_Spec.md](Lean_Feature_Spec.md) |
 | — | Журнал работы команды | [WORKLOG.md](WORKLOG.md) |
 
-> Файл `docs/05-requirements.md` объединяет спецификации прецедентов (LFS) и функциональные требования (FR) в единый документ. Для каждого UC описаны: пользовательская история, список FR, критерии приёмки (AC) и нефункциональные требования (NFR).
+> Файл `Lean_Feature_Spec.md` объединяет спецификации прецедентов (LFS) и функциональные требования (FR) в единый документ. Для каждого UC описаны: пользовательская история, список FR, критерии приёмки (AC) и нефункциональные требования (NFR).
 
 ## Структура
 
 ```text
 ППО/
-├── README.md          ← вы здесь
-├── GLOSSARY.md        словарь терминов
-├── WORKLOG.md         журнал работы команды
-├── docs/              01…05 — по одному файлу на задание
-└── diagrams/          исходники диаграмм и картинки
+├── README.md
+├── GLOSSARY.md
+├── WORKLOG.md
+├── Lean_Feature_Spec.md
+├── domain-model.md
+├── use-case-diagram.png
+├── activity-diagram.png
+└── archive/           старые версии документов (черновики)
 
 ## Команда
 
