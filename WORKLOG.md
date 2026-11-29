@@ -15,8 +15,7 @@
 4. [Границы системы](#4-границы-системы)
 5. [Ключевые решения этапа](#5-ключевые-решения-этапа)
 6. [Открытые вопросы](#6-открытые-вопросы)
-7. [Команда и зоны ответственности](#7-команда-и-зоны-ответственности)
-8. [Связанные документы](#8-связанные-документы)
+7. [Связанные документы](#7-связанные-документы)
 
 ---
 
@@ -166,8 +165,8 @@
 
 ## 6. Связанные документы
 
-- [UC-UML_Diagramm.png](docs/02-use-cases.md) — диаграмма прецедентов
-- [03-activity-diagrams.md](docs/03-activity-diagrams.md) — диаграммы деятельности
-- [domain-model.md](docs/04-domain-model.md) — доменная модель и бизнес-правила
-- [Lean_Feature_Spec.md](docs/05-requirements.md) — функциональные требования первичной приёмки (Lean Feature Spec)
+- [UC-UML_Diagramm.png](UC-UML_Diagramm.png) — диаграмма вариантов использования
+- [03-activity-diagrams.md](activity-diagrams.md) — диаграммы деятельности
+- [domain-model.md](domain-model.md) — доменная модель и бизнес-правила
+- [Lean_Feature_Spec.md](Lean_Feature_Spec.md) — функциональные требования первичной приёмки (Lean Feature Spec)
 - [GLOSSARY.md](GLOSSARY.md) — словарь терминов
